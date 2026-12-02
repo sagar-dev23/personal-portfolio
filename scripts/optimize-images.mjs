@@ -32,7 +32,7 @@ const JOBS = [
   { key: "logo-gtm",        src: "google tag manager.png",      kind: "logo", width: 320 },
   { key: "logo-figma",      src: "Figma-Logo.png",              kind: "logo", width: 320 },
 
-  { key: "work-shree",       src: "sites/shree.png",             kind: "shot" },
+  { key: "work-shree",       src: "sites/shree.webp",            kind: "shot" },
   { key: "client-devx",      src: "clients/devx.svg",            kind: "svg" },
   { key: "client-phi",       src: "clients/phi-designs.svg",     kind: "svg" },
   { key: "client-shree",     src: "clients/shree-air-compressors.webp", kind: "logo", height: 64 },
