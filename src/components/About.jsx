@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { ClientLogos } from "./Logos.jsx";
 import { Img, SectionHead } from "./shared.jsx";
 
 // Server render shows the final number (so crawlers and no-JS visitors see it);
@@ -52,21 +53,6 @@ function SkillBar({ label, pct }) {
     </div>
   );
 }
-
-const TOOLS = [
-  { name: "Webflow",   img: "logo-webflow" },
-  { name: "GitHub",    img: "logo-github" },
-  { name: "ClickUp",   img: "logo-clickup" },
-  { name: "Notion",    img: "logo-notion" },
-  { name: "Microsoft Clarity", img: "logo-clarity" },
-  { name: "HubSpot",   img: "logo-hubspot" },
-  { name: "Zapier",    img: "logo-zapier" },
-  { name: "Make.com",  img: "logo-make" },
-  { name: "n8n",       img: "logo-n8n" },
-  { name: "Google Analytics 4", img: "logo-ga4" },
-  { name: "Google Tag Manager", img: "logo-gtm" },
-  { name: "Figma",     img: "logo-figma" },
-];
 
 export default function About() {
   return (
@@ -157,21 +143,8 @@ export default function About() {
           </div>
         </div>
 
-        {/* Tool wall */}
-        <div className="reveal" style={{ marginTop:64 }}>
-          <div style={{ marginBottom:20 }}>
-            <span className="mono">Stack · tools &amp; platforms</span>
-          </div>
-          <div className="tools">
-            {TOOLS.map(t =>
-              <div className="tool" key={t.name}>
-                <div style={{ width: "100%", height: "100%", display: "flex", alignItems: "center", justifyContent: "center", padding: "12px 16px" }}>
-                  <Img name={t.img} alt={`${t.name} logo`} style={{ width: "100%", maxWidth: 150, height: 56, objectFit: "contain", display: "block" }} />
-                </div>
-              </div>
-            )}
-          </div>
-        </div>
+        {/* Client logos */}
+        <ClientLogos style={{ marginTop:64 }} />
       </div>
     </section>
   );

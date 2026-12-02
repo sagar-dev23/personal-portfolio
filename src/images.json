@@ -89,6 +89,27 @@
     "width": 320,
     "height": 180
   },
+  "work-shree": {
+    "src": "/images/work-shree-1600.webp",
+    "srcSet": "/images/work-shree-800.webp 800w, /images/work-shree-1600.webp 1600w",
+    "width": 1600,
+    "height": 1000
+  },
+  "client-devx": {
+    "src": "/images/client-devx.svg",
+    "width": 519,
+    "height": 158
+  },
+  "client-phi": {
+    "src": "/images/client-phi.svg",
+    "width": 79,
+    "height": 44
+  },
+  "client-shree": {
+    "src": "/images/client-shree.webp",
+    "width": 270,
+    "height": 64
+  },
   "client-tixa": {
     "src": "/images/client-tixa.svg",
     "width": 167,
