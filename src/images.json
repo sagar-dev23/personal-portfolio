@@ -110,6 +110,26 @@
     "width": 270,
     "height": 64
   },
+  "client-momentum91": {
+    "src": "/images/client-momentum91.svg",
+    "width": 139,
+    "height": 16
+  },
+  "client-flowunbounded": {
+    "src": "/images/client-flowunbounded.svg",
+    "width": 947,
+    "height": 272
+  },
+  "client-downdating": {
+    "src": "/images/client-downdating.webp",
+    "width": 64,
+    "height": 64
+  },
+  "client-dhyanam": {
+    "src": "/images/client-dhyanam.webp",
+    "width": 279,
+    "height": 64
+  },
   "client-tixa": {
     "src": "/images/client-tixa.svg",
     "width": 167,

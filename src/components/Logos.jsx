@@ -8,6 +8,12 @@ const CLIENTS = [
   { name: "AltiusHub",             img: "client-altiushub", h: 18 },
   { name: "BestBid",               img: "client-bestbid",   h: 28 },
   { name: "Shree Air Compressors", img: "client-shree",     h: 36 },
+  { name: "Momentum91",            img: "client-momentum91", h: 22 },
+  { name: "Flow Unbounded",        img: "client-flowunbounded", h: 28 },
+  { name: "Downdating",            img: "client-downdating", h: 26, text: "Downdating" },
+  { name: "Dhyanam",               img: "client-dhyanam",   h: 28 },
+  { name: "Ironman Lifestyle",     img: "client-ironman",   h: 24 },
+  { name: "Knockout Fight Club",   img: "client-knockout",  h: 30 },
 ];
 
 export function ClientLogos({ style }) {
@@ -15,13 +21,18 @@ export function ClientLogos({ style }) {
     <div className="reveal" style={{ borderTop:"0.5px solid var(--line)", borderBottom:"0.5px solid var(--line)", padding:"40px 0", overflow:"hidden", ...style }}>
       <span className="mono" style={{ display:"block", marginBottom:32, textAlign:"center" }}>Clients &amp; brands I've worked with</span>
       <div style={{ overflow:"hidden", maskImage:"linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)", WebkitMaskImage:"linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)" }}>
-        <div style={{ display:"flex", gap:0, animation:"marquee 28s linear infinite", width:"max-content" }}>
-          {[0, 1, 2, 3].map(ri =>
+        <div style={{ display:"flex", gap:0, animation:"marquee 55s linear infinite", width:"max-content" }}>
+          {[0, 1].map(ri =>
             // Repeated copies only exist to make the loop seamless, so hide them from assistive tech.
             <div key={ri} aria-hidden={ri ? "true" : undefined} style={{ display:"flex", alignItems:"center", gap:0 }}>
               {CLIENTS.map(c =>
                 <div key={c.name} style={{ display:"flex", alignItems:"center", justifyContent:"center", padding:"0 56px", height:64, borderRight:"0.5px solid var(--line)" }}>
-                  <Img name={c.img} alt={ri ? "" : `${c.name} logo`} style={{ width:"auto", height:c.h, objectFit:"contain", display:"block", filter:"brightness(0)", opacity:0.8 }} />
+                  {c.text
+                    ? <span style={{ display:"inline-flex", alignItems:"center", gap:8, fontFamily:"var(--font-display)", fontWeight:600, fontSize:20, letterSpacing:"-0.02em", color:"var(--fg)", opacity:0.8, whiteSpace:"nowrap" }}>
+                        <Img name={c.img} alt="" style={{ width:"auto", height:c.h, display:"block", filter:"brightness(0)" }} />
+                        {c.text}
+                      </span>
+                    : <Img name={c.img} alt={ri ? "" : `${c.name} logo`} style={{ width:"auto", height:c.h, objectFit:"contain", display:"block", filter:"brightness(0)", opacity:0.8 }} />}
                 </div>
               )}
             </div>
