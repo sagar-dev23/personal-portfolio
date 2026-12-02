@@ -1,27 +1,27 @@
 {
-  "work-shree": {
-    "src": "/images/work-shree-1600.webp",
-    "srcSet": "/images/work-shree-800.webp 800w, /images/work-shree-1600.webp 1600w",
+  "work-phi": {
+    "src": "/images/work-phi-1600.webp",
+    "srcSet": "/images/work-phi-800.webp 800w, /images/work-phi-1600.webp 1600w",
     "width": 1600,
-    "height": 1000
+    "height": 900
   },
-  "work-downdating": {
-    "src": "/images/work-downdating-1600.webp",
-    "srcSet": "/images/work-downdating-800.webp 800w, /images/work-downdating-1600.webp 1600w",
+  "work-devx": {
+    "src": "/images/work-devx-1600.webp",
+    "srcSet": "/images/work-devx-800.webp 800w, /images/work-devx-1600.webp 1600w",
     "width": 1600,
-    "height": 1000
+    "height": 900
   },
-  "work-dhyanam": {
-    "src": "/images/work-dhyanam-1600.webp",
-    "srcSet": "/images/work-dhyanam-800.webp 800w, /images/work-dhyanam-1600.webp 1600w",
+  "work-momentum91": {
+    "src": "/images/work-momentum91-1600.webp",
+    "srcSet": "/images/work-momentum91-800.webp 800w, /images/work-momentum91-1600.webp 1600w",
     "width": 1600,
-    "height": 1000
+    "height": 900
   },
-  "work-bestbid": {
-    "src": "/images/work-bestbid-1600.webp",
-    "srcSet": "/images/work-bestbid-800.webp 800w, /images/work-bestbid-1600.webp 1600w",
+  "work-allevents": {
+    "src": "/images/work-allevents-1600.webp",
+    "srcSet": "/images/work-allevents-800.webp 800w, /images/work-allevents-1600.webp 1600w",
     "width": 1600,
-    "height": 1000
+    "height": 900
   },
   "portrait": {
     "src": "/images/portrait-800.webp",
@@ -88,41 +88,6 @@
     "src": "/images/logo-figma.webp",
     "width": 320,
     "height": 180
-  },
-  "auto-lead-sync-1": {
-    "src": "/images/auto-lead-sync-1.webp",
-    "width": 370,
-    "height": 306
-  },
-  "auto-lead-sync-2": {
-    "src": "/images/auto-lead-sync-2.webp",
-    "width": 1006,
-    "height": 761
-  },
-  "auto-lead-automation": {
-    "src": "/images/auto-lead-automation.webp",
-    "width": 620,
-    "height": 742
-  },
-  "auto-lead-routing": {
-    "src": "/images/auto-lead-routing.webp",
-    "width": 775,
-    "height": 735
-  },
-  "auto-roi-zap": {
-    "src": "/images/auto-roi-zap.webp",
-    "width": 219,
-    "height": 604
-  },
-  "auto-roi-report": {
-    "src": "/images/auto-roi-report.webp",
-    "width": 1024,
-    "height": 489
-  },
-  "auto-roi-calculator": {
-    "src": "/images/auto-roi-calculator.webp",
-    "width": 540,
-    "height": 771
   },
   "client-tixa": {
     "src": "/images/client-tixa.svg",
