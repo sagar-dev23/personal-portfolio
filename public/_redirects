@@ -1,0 +1,7 @@
+# Pages from the multi-page redesign (live briefly), now pointing to the homepage
+/website-development / 301
+/automation / 301
+/work / 301
+/work/* / 301
+/about / 301
+/contact / 301
